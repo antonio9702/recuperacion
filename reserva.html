@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva - RentCar Ltda.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYI3E9JrIdtIUWiLxhj_W9GO95c1Y97V5pBw&s" alt="Logo RentCar" class="logo">
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="autos.html">Autos</a>
+        <a href="reserva.html">Reserva</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section>
+    <h1>Reserva tu vehículo</h1>
+    <p>Completa la siguiente información para solicitar tu reserva.</p>
+
+    <form class="formulario-reserva">
+        <label>Nombre:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Tipo de vehículo:</label><br>
+        <select required>
+            <option value="">Seleccione...</option>
+            <option>Sedán</option>
+            <option>SUV</option>
+            <option>Camioneta</option>
+            <option>Deportivo</option>
+        </select><br><br>
+
+        <label>Fecha de reserva:</label><br>
+        <input type="date" required><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 RentCar Ltda.</p>
+</footer>
+</body>
+</html>

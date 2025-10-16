@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #222;
+    margin: 0;
+}
+header {
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px 0;
+}
+.logo {
+    width: 180px;
+    margin-bottom: 5px;
+}
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: rgb(114, 23, 23);
+    font-weight: bold;
+}
+nav a:hover {
+    color: rgb(128, 128, 4);
+}
+.banner img {
+    width: 100%;
+    display: block;
+}
+section {
+    padding: 20px;
+    text-align: center;
+}
+footer {
+    background-color: rgb(3, 3, 82);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.auto {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin: 10px;
+    padding: 10px;
+    width: 250px;
+}
+.auto img {
+    width: 100%;
+    border-radius: 8px;
+}
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+form input, form select, form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background-color: rgb(117, 25, 25);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkred;
+}
+.formulario-reserva {
+    width: 300px;
+    text-align: left;
+    margin-left: 40px;
+}
+.contacto {
+    text-align: left;
+    margin-left: 0;
+    padding-left: 40px;
+}
